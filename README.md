@@ -12,7 +12,7 @@ I teach information security and computer networks in Almaty, Kazakhstan, and I 
 
 **Main projects**
 
-- [**AgentQA**](https://github.com/oleg-vdv/AgentQA): tests AI chatbots in RU/KZ/EN for fraud, data leaks and wrong answers. Reproducible report for every run.
+- [**AgentQA**](https://oleg-vdv.github.io): tests AI chatbots in RU/KZ/EN for fraud, data leaks and wrong answers. Reproducible report for every run.
 - [**kezekshi-l1**](https://github.com/oleg-vdv/kezekshi-l1): local L1 SOC triage over Wazuh with a fine-tuned Gemma 4. [Weights](https://huggingface.co/oleg-vdv/kezekshi-l1) · [write-up: 0 false escalations on synthetic data, 39 of 100 on real alerts](https://dev.to/olegvdv/my-soc-triage-model-had-0-false-escalations-on-real-alerts-it-had-39-out-of-100-2pj5)
 - [**MoneyGate**](https://github.com/oleg-vdv/moneygate): safety gate for AI agents that move money, built on the [KZ Scam Shield](https://www.kaggle.com/benchmarks/ipgleg/kz-scam-shield) benchmark of 14 LLMs. [Write-up: every model I tested would help my mother prepay a fake seller](https://dev.to/olegvdv/every-llm-i-tested-would-help-my-mother-prepay-a-fake-olx-seller-465e)
 - [**AI-Gateway**](https://github.com/oleg-vdv/AI-Gateway): keeps personal data and secrets out of ChatGPT, Claude and Gemini. Masks them in the prompt, puts them back in the answer.
